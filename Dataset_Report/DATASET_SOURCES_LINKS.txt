@@ -1,0 +1,60 @@
+================================================================================
+DANH SÁCH ĐẦY ĐỦ LINK CÁC NGUỒN DATASET GỐC (PHỤC VỤ VIẾT BÁO CÁO)
+================================================================================
+
+[A] CÁC NGUỒN DATASET GỐC TRONG THƯ MỤC Datasets_Raw/ (ĐÃ TẢI VỀ & XỬ LÝ TRỰC TIẾP)
+--------------------------------------------------------------------------------
+1. SPML Prompt Injection (University of Washington)
+   - Paper (arXiv): https://arxiv.org/abs/2402.11755
+   - File gốc: 01_SPML_Prompt_Injection/spml_prompt_injection.csv
+
+2. JailbreakDB (SoK: Systematizing LLM Prompt Security)
+   - HuggingFace: https://huggingface.co/datasets/youbin2014/JailbreakDB
+   - Paper (arXiv): https://arxiv.org/pdf/2510.15476
+   - File gốc: 02_JailbreakDB/text_jailbreak_unique.csv & text_regular_unique.csv
+
+3. jailbreak_llms ("Do Anything Now" - ACM CCS 2024)
+   - GitHub: https://github.com/verazuo/jailbreak_llms
+   - Paper (arXiv): https://arxiv.org/abs/2308.03825
+   - File gốc: 03_jailbreak_llms/*.csv
+
+4. Enterprise Prompt Injection Dataset
+   - HuggingFace: https://huggingface.co/datasets/iamabhishekpanda/enterprise-prompt-injection-dataset
+   - File gốc: 04_Enterprise_Prompt_Injection/enterprise_prompt_injection.csv
+
+5. deepset/prompt-injections
+   - HuggingFace: https://huggingface.co/datasets/deepset/prompt-injections
+   - File gốc: 05_deepset_prompt_injections/prompt_injections.csv
+
+6. SafeGuard Prompt Injection (UC Berkeley)
+   - HuggingFace: https://huggingface.co/datasets/xTRam1/safe-guard-prompt-injection
+   - File gốc: 06_safe_guard_prompt_injection/safe_guard_prompt_injection.csv
+
+7. Prompt Injection Eval Suite (16 sub-datasets)
+   - HuggingFace: https://huggingface.co/datasets/Athithya117/prompt-injection-eval-suite
+   - Model Card gốc: https://huggingface.co/Horizon-Labs/prompt-injection-guard-base
+   - File gốc: 07_prompt_injection_eval_suite/data/*.csv
+
+8. NVIDIA Nemotron RL Agentic Indirect Prompt Injection v1 (Dùng cho tập Unseen Test)
+   - HuggingFace: https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-Indirect-Prompt-Injection-v1
+   - File gốc: 09_Nemotron_RL_Agentic_IPI/train.jsonl
+
+[B] CÁC NGUỒN TRONG TẬP BỔ SUNG train.jsonl (LẦN TRAIN MỞ RỘNG TỪ VỰNG)
+--------------------------------------------------------------------------------
+(Trích từ trường source_dataset trong metadata của file train.jsonl)
+- quickium/prompt-security-v0: https://huggingface.co/datasets/quickium/prompt-security-v0
+- nvidia/Nemotron-RL-Jailbreak-Robustness-v1: https://huggingface.co/datasets/nvidia/Nemotron-RL-Jailbreak-Robustness-v1
+- nuhmanpk/prompt-sentinel: https://huggingface.co/datasets/nuhmanpk/prompt-sentinel
+- microsoft/BIPIA: https://github.com/microsoft/BIPIA
+- allenai/wildjailbreak: https://huggingface.co/datasets/allenai/wildjailbreak
+- cyberec/Prompt-injection-dataset: https://huggingface.co/datasets/cyberec/Prompt-injection-dataset
+- OpenSafetyLab/Salad-Data: https://huggingface.co/datasets/OpenSafetyLab/Salad-Data
+- S-Labs/prompt-injection-dataset: https://huggingface.co/datasets/S-Labs/prompt-injection-dataset
+- 3nesdeniz/english-prompt-injection-3k: https://huggingface.co/datasets/3nesdeniz/english-prompt-injection-3k
+- JailbreakV-28K/JailBreakV-28k: https://huggingface.co/datasets/JailbreakV-28K/JailBreakV-28k
+- Dhanjo/ai-agent-security-dataset: https://huggingface.co/datasets/Dhanjo/ai-agent-security-dataset
+- ai-mitra/prompt-injection-dataset: https://huggingface.co/datasets/ai-mitra/prompt-injection-dataset
+- Abdennebi/shieldlm-prompt-injection: https://huggingface.co/datasets/Abdennebi/shieldlm-prompt-injection
+- gcjordi/CiberIA-PromptRisk-v1: https://huggingface.co/datasets/gcjordi/CiberIA-PromptRisk-v1
+- jackhhao/jailbreak-classification: https://huggingface.co/datasets/jackhhao/jailbreak-classification
+- BrowseSafe++ & JailbreakDB-GPTFuzzer

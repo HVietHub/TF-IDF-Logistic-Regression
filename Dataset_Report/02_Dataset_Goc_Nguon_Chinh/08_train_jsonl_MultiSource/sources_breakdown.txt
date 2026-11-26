@@ -1,0 +1,36 @@
+CÁC NGUỒN TRONG FILE train.jsonl (35,264 mẫu = 18,173 PI + 17,091 JB)
+Lưu ý: Các mã source_dataset dưới đây được trích trực tiếp từ metadata của file train.jsonl:
+
+1. quickium/prompt-security-v0 (4,946 mẫu)
+   -> https://huggingface.co/datasets/quickium/prompt-security-v0
+2. nvidia/Nemotron-RL-Jailbreak-Robustness-v1 (4,629 mẫu)
+   -> https://huggingface.co/datasets/nvidia/Nemotron-RL-Jailbreak-Robustness-v1
+3. nuhmanpk/prompt-sentinel (4,310 mẫu)
+   -> https://huggingface.co/datasets/nuhmanpk/prompt-sentinel
+4. microsoft/BIPIA (3,347 mẫu)
+   -> https://github.com/microsoft/BIPIA
+5. BrowseSafe++ (3,063 mẫu)
+6. JailbreakDB-GPTFuzzer (3,063 mẫu)
+   -> https://huggingface.co/datasets/youbin2014/JailbreakDB
+7. allenai/wildjailbreak (2,977 mẫu)
+   -> https://huggingface.co/datasets/allenai/wildjailbreak
+8. cyberec/Prompt-injection-dataset (2,099 mẫu)
+   -> https://huggingface.co/datasets/cyberec/Prompt-injection-dataset
+9. OpenSafetyLab/Salad-Data (1,364 mẫu)
+   -> https://huggingface.co/datasets/OpenSafetyLab/Salad-Data
+10. S-Labs/prompt-injection-dataset (1,200 mẫu)
+    -> https://huggingface.co/datasets/S-Labs/prompt-injection-dataset
+11. 3nesdeniz/english-prompt-injection-3k (1,187 mẫu)
+    -> https://huggingface.co/datasets/3nesdeniz/english-prompt-injection-3k
+12. JailbreakV-28K/JailBreakV-28k (1,114 mẫu)
+    -> https://huggingface.co/datasets/JailbreakV-28K/JailBreakV-28k
+13. Dhanjo/ai-agent-security-dataset (743 mẫu)
+    -> https://huggingface.co/datasets/Dhanjo/ai-agent-security-dataset
+14. ai-mitra/prompt-injection-dataset (740 mẫu)
+    -> https://huggingface.co/datasets/ai-mitra/prompt-injection-dataset
+15. Abdennebi/shieldlm-prompt-injection (316 mẫu)
+    -> https://huggingface.co/datasets/Abdennebi/shieldlm-prompt-injection
+16. gcjordi/CiberIA-PromptRisk-v1 (135 mẫu)
+    -> https://huggingface.co/datasets/gcjordi/CiberIA-PromptRisk-v1
+17. jackhhao/jailbreak-classification (31 mẫu)
+    -> https://huggingface.co/datasets/jackhhao/jailbreak-classification
